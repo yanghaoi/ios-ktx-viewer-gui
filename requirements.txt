@@ -1,0 +1,4 @@
+pillow
+pyliblzfse
+astc_decomp
+tkinterdnd2
